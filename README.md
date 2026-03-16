@@ -1,17 +1,16 @@
 # Hi there 👋, I'm Jesse
 
-🎓 Recent graduate from **Oude Molen Technical High School**  
-💻 Currently studying **Cybersecurity** at Eduvos  
+🎓 Attended **Oude Molen Technical High School**  
+💻 Graduated **Cybersecurity** at Eduvos  
 🔧 Skilled in Linux, Networking, and Troubleshooting  
 📍 Based in Cape Town, South Africa  
 
 ---
 
 ### 🚀 About Me
-- 🌱 I’m learning **A+, Network+, Security+, Linux Admin, CySA+**
+- 🌱 I've learnt **A+, Network+, Security+, Linux Admin, CySA+**
 - 🛠️ Hands-on with **VM setup, web server config, and debugging**
 - 🎯 Goal: Break into IT support & cybersecurity roles
-- ⚡ Fun fact: I’ve worked as an **AV technician & event assistant**
 
 ---
 
