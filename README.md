@@ -19,14 +19,3 @@
   ![Linux](https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=white)  
   ![PowerShell](https://img.shields.io/badge/PowerShell-2C2D72?style=for-the-badge&logo=powershell&logoColor=white)  
   ![Networking](https://img.shields.io/badge/Networking-0078D4?style=for-the-badge&logo=cisco&logoColor=white)  
-
----
-
-### 📊 GitHub Stats
-![Jesse's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jesse-Anthony&show_icons=true&theme=radical)
-
----
-
-### 📫 Connect With Me
-- LinkedIn: [www.linkedin.com/in/jesse-anthony-897bab3a9]
-- Email: [jessejordananthony2006@gmail.com]
